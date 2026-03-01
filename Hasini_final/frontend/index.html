@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chess AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="main-container">
+    <!-- LEFT COLUMN: BOARD -->
+    <div class="game-section">
+      <div class="header">
+        <h1>Chess AI</h1>
+      </div>
+      <div id="board" class="board"></div>
+      <div id="gameOverOverlay" class="overlay hidden">
+        <div class="overlay-content">
+          <h2 id="winnerText">Game Over</h2>
+          <button class="btn-primary" onclick="resetGame()">Play Again</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT COLUMN: STATUS & CONTROLS -->
+    <div class="sidebar">
+      <!-- GAME STATUS -->
+      <div class="panel status-panel">
+        <h2>Game Status</h2>
+        <div id="status" class="status-indicator animate-in">White's Turn</div>
+
+        <div class="stats-grid">
+          <div class="stats-group">
+            <label>Eval Score</label>
+            <div class="stat-value" id="score">0.00</div>
+          </div>
+          <div class="stats-group">
+            <label>Last Move</label>
+            <div id="lastMove" class="stat-value highlight-text">None</div>
+          </div>
+        </div>
+
+        <div class="stats-group">
+          <div class="label-row">
+            <label>Player Advantage</label>
+            <span class="stat-subtext" id="playerAdv">0.00</span>
+          </div>
+          <div class="progress-bar-container">
+            <div class="progress-bar" id="playerAdvBar" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <div class="stats-group">
+          <div class="label-row">
+            <label>CPU Advantage</label>
+            <span class="stat-subtext" id="cpuAdv">0.00</span>
+          </div>
+          <div class="progress-bar-container">
+            <div class="progress-bar cpu" id="cpuAdvBar" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AI CONFIGURATION -->
+      <div class="panel config-panel">
+        <h3>AI Strategy</h3>
+        <select id="strategySelect" onchange="updateStrategy()">
+          <option value="alphabeta" selected>Alpha-Beta (Best)</option>
+          <option value="minimax">Minimax (Standard)</option>
+          <option value="greedy">Greedy (Simple)</option>
+        </select>
+
+        <div class="depth-control">
+          <label>Search Depth: <span id="depthVal">3</span></label>
+          <input type="range" id="depthRange" min="1" max="5" value="3" oninput="updateStrategy()">
+        </div>
+      </div>
+
+      <div class="controls">
+        <button class="btn-primary" onclick="resetGame()">New Game</button>
+      </div>
+
+      <!-- CPU THINKING INSIGHTS -->
+      <div id="insightPanel" class="panel insight-panel hidden">
+        <label>DAA Engine Analysis</label>
+        <div id="cpuInsight" class="insight-text">...</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

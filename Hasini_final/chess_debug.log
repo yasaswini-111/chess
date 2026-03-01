@@ -1,0 +1,1146 @@
+2026-02-15 15:17:14,669 - WARNING -  * Debugger is active!
+2026-02-15 15:17:14,672 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:17:14,680 - WARNING -  * Debugger is active!
+2026-02-15 15:17:14,683 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:17:15,253 - WARNING -  * Debugger is active!
+2026-02-15 15:17:15,253 - WARNING -  * Debugger is active!
+2026-02-15 15:17:15,256 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:17:35,339 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\backend\\alphabeta_wrapper.py', reloading
+2026-02-15 15:17:35,340 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\backend\\alphabeta_wrapper.py', reloading
+2026-02-15 15:17:35,734 - WARNING -  * Debugger is active!
+2026-02-15 15:17:35,735 - WARNING -  * Debugger is active!
+2026-02-15 15:17:35,737 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:17:35,738 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:17:35,759 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\backend\\alphabeta_wrapper.py', reloading
+2026-02-15 15:17:35,764 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\backend\\alphabeta_wrapper.py', reloading
+2026-02-15 15:17:36,159 - WARNING -  * Debugger is active!
+2026-02-15 15:17:36,161 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:17:36,164 - WARNING -  * Debugger is active!
+2026-02-15 15:17:36,166 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:17:55,497 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-15 15:17:55,497 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-15 15:17:55,499 - INFO -  * Restarting with stat
+2026-02-15 15:17:55,798 - WARNING -  * Debugger is active!
+2026-02-15 15:17:55,801 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:20:27,394 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\backend\\app.py', reloading
+2026-02-15 15:20:27,396 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\backend\\app.py', reloading
+2026-02-15 15:20:27,396 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\backend\\app.py', reloading
+2026-02-15 15:20:27,448 - INFO -  * Restarting with stat
+2026-02-15 15:20:27,810 - WARNING -  * Debugger is active!
+2026-02-15 15:20:27,810 - WARNING -  * Debugger is active!
+2026-02-15 15:20:27,812 - WARNING -  * Debugger is active!
+2026-02-15 15:20:27,814 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:20:27,815 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:20:27,815 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:20:27,828 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\backend\\app.py', reloading
+2026-02-15 15:20:28,204 - WARNING -  * Debugger is active!
+2026-02-15 15:20:28,207 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:21:49,757 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-15 15:21:49,757 - INFO - [33mPress CTRL+C to quit[0m
+2026-02-15 15:21:49,760 - INFO -  * Restarting with stat
+2026-02-15 15:21:50,065 - WARNING -  * Debugger is active!
+2026-02-15 15:21:50,068 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:27:38,499 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:27:38,900 - WARNING -  * Debugger is active!
+2026-02-15 15:27:38,900 - WARNING -  * Debugger is active!
+2026-02-15 15:27:38,904 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:27:38,904 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:27:46,486 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:27:46,545 - INFO -  * Restarting with stat
+2026-02-15 15:27:46,851 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:27:46,901 - WARNING -  * Debugger is active!
+2026-02-15 15:27:46,903 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:27:46,955 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:27:46,956 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:27:47,235 - WARNING -  * Debugger is active!
+2026-02-15 15:27:47,239 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:27:47,346 - WARNING -  * Debugger is active!
+2026-02-15 15:27:47,346 - WARNING -  * Debugger is active!
+2026-02-15 15:27:47,349 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:27:47,349 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:29:51,425 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:29:51,479 - INFO -  * Restarting with stat
+2026-02-15 15:29:51,758 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:29:51,780 - WARNING -  * Debugger is active!
+2026-02-15 15:29:51,782 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:29:51,869 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:29:51,871 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:29:52,087 - WARNING -  * Debugger is active!
+2026-02-15 15:29:52,089 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:29:52,201 - WARNING -  * Debugger is active!
+2026-02-15 15:29:52,202 - WARNING -  * Debugger is active!
+2026-02-15 15:29:52,204 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:29:52,205 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:30:14,866 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:30:14,910 - INFO -  * Restarting with stat
+2026-02-15 15:30:15,172 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:30:15,206 - WARNING -  * Debugger is active!
+2026-02-15 15:30:15,209 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:30:15,293 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:30:15,295 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:30:15,491 - WARNING -  * Debugger is active!
+2026-02-15 15:30:15,494 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:30:15,610 - WARNING -  * Debugger is active!
+2026-02-15 15:30:15,610 - WARNING -  * Debugger is active!
+2026-02-15 15:30:15,613 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:30:15,615 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:18,603 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:18,656 - INFO -  * Restarting with stat
+2026-02-15 15:39:18,985 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:19,112 - WARNING -  * Debugger is active!
+2026-02-15 15:39:19,114 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:19,116 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:19,146 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:19,493 - WARNING -  * Debugger is active!
+2026-02-15 15:39:19,499 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:19,606 - WARNING -  * Debugger is active!
+2026-02-15 15:39:19,610 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:19,648 - WARNING -  * Debugger is active!
+2026-02-15 15:39:19,652 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:35,213 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:35,263 - INFO -  * Restarting with stat
+2026-02-15 15:39:35,614 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:35,705 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:35,740 - WARNING -  * Debugger is active!
+2026-02-15 15:39:35,744 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:35,745 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:36,143 - WARNING -  * Debugger is active!
+2026-02-15 15:39:36,147 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:36,206 - WARNING -  * Debugger is active!
+2026-02-15 15:39:36,209 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:36,253 - WARNING -  * Debugger is active!
+2026-02-15 15:39:36,257 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:48,828 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:48,889 - INFO -  * Restarting with stat
+2026-02-15 15:39:49,221 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:49,292 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:49,330 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:49,402 - WARNING -  * Debugger is active!
+2026-02-15 15:39:49,407 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:49,744 - WARNING -  * Debugger is active!
+2026-02-15 15:39:49,750 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:49,807 - WARNING -  * Debugger is active!
+2026-02-15 15:39:49,812 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:49,846 - WARNING -  * Debugger is active!
+2026-02-15 15:39:49,851 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:50,773 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:50,837 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:50,873 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:51,276 - WARNING -  * Debugger is active!
+2026-02-15 15:39:51,281 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:51,330 - WARNING -  * Debugger is active!
+2026-02-15 15:39:51,335 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:51,370 - WARNING -  * Debugger is active!
+2026-02-15 15:39:51,374 - INFO -  * Debugger PIN: 145-157-206
+2026-02-15 15:39:51,434 - INFO -  * Detected change in 'C:\\Users\\Public\\Documents\\4thsem\\projects\\Hasini_final\\Hasini_final\\gui.py', reloading
+2026-02-15 15:39:51,490 - INFO -  * Restarting with stat
+2026-02-15 15:39:51,940 - WARNING -  * Debugger is active!
+2026-02-15 15:39:51,944 - INFO -  * Debugger PIN: 145-157-206
+2026-03-01 01:29:46,613 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-01 01:29:46,614 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-01 01:29:46,618 - INFO -  * Restarting with stat
+2026-03-01 01:29:46,910 - WARNING -  * Debugger is active!
+2026-03-01 01:29:46,924 - INFO -  * Debugger PIN: 110-149-824
+2026-03-01 01:30:14,110 - INFO -  * Detected change in 'E:\\4th_sem\\DAA\\hasini\\Hasini_final (2)\\Hasini_final\\Hasini_final\\backend\\app.py', reloading
+2026-03-01 01:30:14,174 - INFO -  * Restarting with stat
+2026-03-01 01:32:05,674 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-01 01:32:05,675 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-01 01:32:05,677 - INFO -  * Restarting with stat
+2026-03-01 01:32:05,980 - WARNING -  * Debugger is active!
+2026-03-01 01:32:05,984 - INFO -  * Debugger PIN: 110-149-824
+2026-03-01 01:32:50,646 - INFO - 127.0.0.1 - - [01/Mar/2026 01:32:50] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:32:54,207 - INFO - 127.0.0.1 - - [01/Mar/2026 01:32:54] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:32:54,216 - INFO - 127.0.0.1 - - [01/Mar/2026 01:32:54] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:32:55,587 - INFO - 127.0.0.1 - - [01/Mar/2026 01:32:55] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:32:55,593 - INFO - Received /move request. Data: {'move': 'd2d4'}
+2026-03-01 01:32:55,594 - INFO - User move processed. New FEN: rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq - 0 1
+2026-03-01 01:32:55,596 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 2
+2026-03-01 01:32:55,596 - INFO - alphabeta_cpu_move called. FEN: rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq - 0 1
+2026-03-01 01:32:55,597 - DEBUG - Turn: WHITE, depth: 2
+2026-03-01 01:32:55,600 - DEBUG - maximizing_player = True
+2026-03-01 01:32:55,602 - DEBUG - Moves to evaluate: 20
+2026-03-01 01:32:55,637 - INFO - Selected move: d7d5 with score -0.5
+2026-03-01 01:32:55,637 - INFO - CPU Move committed: d7d5. Time taken: 0.04s. New FEN: rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2
+2026-03-01 01:32:55,640 - INFO - 127.0.0.1 - - [01/Mar/2026 01:32:55] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:32:59,687 - INFO - 127.0.0.1 - - [01/Mar/2026 01:32:59] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:32:59,695 - INFO - 127.0.0.1 - - [01/Mar/2026 01:32:59] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:33:01,308 - INFO - 127.0.0.1 - - [01/Mar/2026 01:33:01] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:33:01,314 - INFO - Received /move request. Data: {'move': 'c1f4'}
+2026-03-01 01:33:01,314 - INFO - User move processed. New FEN: rnbqkbnr/ppp1pppp/8/3p4/3P1B2/8/PPP1PPPP/RN1QKBNR b KQkq - 1 2
+2026-03-01 01:33:01,314 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 2
+2026-03-01 01:33:01,316 - INFO - alphabeta_cpu_move called. FEN: rnbqkbnr/ppp1pppp/8/3p4/3P1B2/8/PPP1PPPP/RN1QKBNR b KQkq - 1 2
+2026-03-01 01:33:01,316 - DEBUG - Turn: WHITE, depth: 2
+2026-03-01 01:33:01,317 - DEBUG - maximizing_player = True
+2026-03-01 01:33:01,317 - DEBUG - Moves to evaluate: 27
+2026-03-01 01:33:01,352 - INFO - Selected move: g8f6 with score -1.0
+2026-03-01 01:33:01,353 - INFO - CPU Move committed: g8f6. Time taken: 0.04s. New FEN: rnbqkb1r/ppp1pppp/5n2/3p4/3P1B2/8/PPP1PPPP/RN1QKBNR w KQkq - 2 3
+2026-03-01 01:33:01,354 - INFO - 127.0.0.1 - - [01/Mar/2026 01:33:01] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:33:03,489 - INFO - 127.0.0.1 - - [01/Mar/2026 01:33:03] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:33:03,495 - INFO - 127.0.0.1 - - [01/Mar/2026 01:33:03] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:33:05,481 - INFO - 127.0.0.1 - - [01/Mar/2026 01:33:05] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:33:05,489 - INFO - Received /move request. Data: {'move': 'f4c7'}
+2026-03-01 01:33:05,489 - INFO - User move processed. New FEN: rnbqkb1r/ppB1pppp/5n2/3p4/3P4/8/PPP1PPPP/RN1QKBNR b KQkq - 0 3
+2026-03-01 01:33:05,491 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 2
+2026-03-01 01:33:05,492 - INFO - alphabeta_cpu_move called. FEN: rnbqkb1r/ppB1pppp/5n2/3p4/3P4/8/PPP1PPPP/RN1QKBNR b KQkq - 0 3
+2026-03-01 01:33:05,492 - DEBUG - Turn: WHITE, depth: 2
+2026-03-01 01:33:05,493 - DEBUG - maximizing_player = True
+2026-03-01 01:33:05,493 - DEBUG - Moves to evaluate: 28
+2026-03-01 01:33:05,522 - INFO - Selected move: d8c7 with score 1.5
+2026-03-01 01:33:05,523 - INFO - CPU Move committed: d8c7. Time taken: 0.04s. New FEN: rnb1kb1r/ppq1pppp/5n2/3p4/3P4/8/PPP1PPPP/RN1QKBNR w KQkq - 0 4
+2026-03-01 01:33:05,525 - INFO - 127.0.0.1 - - [01/Mar/2026 01:33:05] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:33:08,984 - INFO - 127.0.0.1 - - [01/Mar/2026 01:33:08] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:34:36,145 - INFO -  * Detected change in 'E:\\4th_sem\\DAA\\hasini\\Hasini_final (2)\\Hasini_final\\Hasini_final\\backend\\evaluation.py', reloading
+2026-03-01 01:34:36,183 - INFO -  * Restarting with stat
+2026-03-01 01:34:36,554 - WARNING -  * Debugger is active!
+2026-03-01 01:34:36,559 - INFO -  * Debugger PIN: 110-149-824
+2026-03-01 01:35:07,874 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-01 01:35:07,875 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-01 01:35:07,876 - INFO -  * Restarting with stat
+2026-03-01 01:35:08,144 - WARNING -  * Debugger is active!
+2026-03-01 01:35:08,148 - INFO -  * Debugger PIN: 110-149-824
+2026-03-01 01:35:51,034 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-01 01:35:51,034 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-01 01:35:51,036 - INFO -  * Restarting with stat
+2026-03-01 01:35:51,368 - WARNING -  * Debugger is active!
+2026-03-01 01:35:51,373 - INFO -  * Debugger PIN: 110-149-824
+2026-03-01 01:35:57,576 - INFO - 127.0.0.1 - - [01/Mar/2026 01:35:57] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:36:01,205 - INFO - 127.0.0.1 - - [01/Mar/2026 01:36:01] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:37:40,306 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-01 01:37:40,306 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-01 01:37:40,308 - INFO -  * Restarting with stat
+2026-03-01 01:37:40,640 - WARNING -  * Debugger is active!
+2026-03-01 01:37:40,644 - INFO -  * Debugger PIN: 110-149-824
+2026-03-01 01:39:04,702 - INFO - 127.0.0.1 - - [01/Mar/2026 01:39:04] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:39:15,421 - INFO - 127.0.0.1 - - [01/Mar/2026 01:39:15] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:39:17,380 - INFO - 127.0.0.1 - - [01/Mar/2026 01:39:17] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:39:17,387 - INFO - 127.0.0.1 - - [01/Mar/2026 01:39:17] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:39:18,379 - INFO - 127.0.0.1 - - [01/Mar/2026 01:39:18] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:39:18,383 - INFO - Received /move request. Data: {'move': 'f2f4'}
+2026-03-01 01:39:18,385 - INFO - User move processed. New FEN: rnbqkbnr/pppppppp/8/8/5P2/8/PPPPP1PP/RNBQKBNR b KQkq - 0 1
+2026-03-01 01:39:18,386 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 2
+2026-03-01 01:39:18,386 - INFO - alphabeta_cpu_move called. FEN: rnbqkbnr/pppppppp/8/8/5P2/8/PPPPP1PP/RNBQKBNR b KQkq - 0 1
+2026-03-01 01:39:18,387 - DEBUG - Turn: WHITE, depth: 2
+2026-03-01 01:39:18,387 - DEBUG - maximizing_player = True
+2026-03-01 01:39:18,388 - DEBUG - Moves to evaluate: 20
+2026-03-01 01:39:18,417 - INFO - Selected move: d7d5 with score 0.0
+2026-03-01 01:39:18,418 - INFO - CPU Move committed: d7d5. Time taken: 0.04s. New FEN: rnbqkbnr/ppp1pppp/8/3p4/5P2/8/PPPPP1PP/RNBQKBNR w KQkq - 0 2
+2026-03-01 01:39:18,421 - INFO - 127.0.0.1 - - [01/Mar/2026 01:39:18] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:39:19,847 - INFO - 127.0.0.1 - - [01/Mar/2026 01:39:19] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:39:19,852 - INFO - 127.0.0.1 - - [01/Mar/2026 01:39:19] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:39:21,003 - INFO - 127.0.0.1 - - [01/Mar/2026 01:39:21] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:39:21,007 - INFO - Received /move request. Data: {'move': 'g1f3'}
+2026-03-01 01:39:21,008 - INFO - User move processed. New FEN: rnbqkbnr/ppp1pppp/8/3p4/5P2/5N2/PPPPP1PP/RNBQKB1R b KQkq - 1 2
+2026-03-01 01:39:21,011 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 2
+2026-03-01 01:39:21,012 - INFO - alphabeta_cpu_move called. FEN: rnbqkbnr/ppp1pppp/8/3p4/5P2/5N2/PPPPP1PP/RNBQKB1R b KQkq - 1 2
+2026-03-01 01:39:21,012 - DEBUG - Turn: WHITE, depth: 2
+2026-03-01 01:39:21,012 - DEBUG - maximizing_player = True
+2026-03-01 01:39:21,014 - DEBUG - Moves to evaluate: 28
+2026-03-01 01:39:21,031 - INFO - Selected move: g8h6 with score 0.0
+2026-03-01 01:39:21,032 - INFO - CPU Move committed: g8h6. Time taken: 0.03s. New FEN: rnbqkb1r/ppp1pppp/7n/3p4/5P2/5N2/PPPPP1PP/RNBQKB1R w KQkq - 2 3
+2026-03-01 01:39:21,034 - INFO - 127.0.0.1 - - [01/Mar/2026 01:39:21] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:39:22,350 - INFO - 127.0.0.1 - - [01/Mar/2026 01:39:22] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:39:22,355 - INFO - 127.0.0.1 - - [01/Mar/2026 01:39:22] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:39:23,631 - INFO - 127.0.0.1 - - [01/Mar/2026 01:39:23] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:39:23,633 - INFO - Received /move request. Data: {'move': 'f3d4'}
+2026-03-01 01:39:23,636 - INFO - User move processed. New FEN: rnbqkb1r/ppp1pppp/7n/3p4/3N1P2/8/PPPPP1PP/RNBQKB1R b KQkq - 3 3
+2026-03-01 01:39:23,636 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 2
+2026-03-01 01:39:23,636 - INFO - alphabeta_cpu_move called. FEN: rnbqkb1r/ppp1pppp/7n/3p4/3N1P2/8/PPPPP1PP/RNBQKB1R b KQkq - 3 3
+2026-03-01 01:39:23,638 - DEBUG - Turn: WHITE, depth: 2
+2026-03-01 01:39:23,638 - DEBUG - maximizing_player = True
+2026-03-01 01:39:23,639 - DEBUG - Moves to evaluate: 27
+2026-03-01 01:39:23,657 - INFO - Selected move: h8g8 with score -0.5
+2026-03-01 01:39:23,658 - INFO - CPU Move committed: h8g8. Time taken: 0.02s. New FEN: rnbqkbr1/ppp1pppp/7n/3p4/3N1P2/8/PPPPP1PP/RNBQKB1R w KQq - 4 4
+2026-03-01 01:39:23,659 - INFO - 127.0.0.1 - - [01/Mar/2026 01:39:23] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:39:25,312 - INFO - 127.0.0.1 - - [01/Mar/2026 01:39:25] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:39:25,317 - INFO - 127.0.0.1 - - [01/Mar/2026 01:39:25] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:39:26,651 - INFO - 127.0.0.1 - - [01/Mar/2026 01:39:26] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:39:26,654 - INFO - Received /move request. Data: {'move': 'd4f5'}
+2026-03-01 01:39:26,655 - INFO - User move processed. New FEN: rnbqkbr1/ppp1pppp/7n/3p1N2/5P2/8/PPPPP1PP/RNBQKB1R b KQq - 5 4
+2026-03-01 01:39:26,655 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 2
+2026-03-01 01:39:26,657 - INFO - alphabeta_cpu_move called. FEN: rnbqkbr1/ppp1pppp/7n/3p1N2/5P2/8/PPPPP1PP/RNBQKB1R b KQq - 5 4
+2026-03-01 01:39:26,657 - DEBUG - Turn: WHITE, depth: 2
+2026-03-01 01:39:26,658 - DEBUG - maximizing_player = True
+2026-03-01 01:39:26,658 - DEBUG - Moves to evaluate: 24
+2026-03-01 01:39:26,672 - INFO - Selected move: c8f5 with score 3.0
+2026-03-01 01:39:26,672 - INFO - CPU Move committed: c8f5. Time taken: 0.02s. New FEN: rn1qkbr1/ppp1pppp/7n/3p1b2/5P2/8/PPPPP1PP/RNBQKB1R w KQq - 0 5
+2026-03-01 01:39:26,673 - INFO - 127.0.0.1 - - [01/Mar/2026 01:39:26] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:40:16,579 - INFO - 127.0.0.1 - - [01/Mar/2026 01:40:16] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:40:16,614 - INFO - 127.0.0.1 - - [01/Mar/2026 01:40:16] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:40:16,620 - INFO - 127.0.0.1 - - [01/Mar/2026 01:40:16] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:40:23,733 - INFO - 127.0.0.1 - - [01/Mar/2026 01:40:23] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:40:23,738 - INFO - 127.0.0.1 - - [01/Mar/2026 01:40:23] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:40:25,189 - INFO - 127.0.0.1 - - [01/Mar/2026 01:40:25] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:40:25,220 - INFO - 127.0.0.1 - - [01/Mar/2026 01:40:25] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:40:25,225 - INFO - 127.0.0.1 - - [01/Mar/2026 01:40:25] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:40:25,408 - INFO - 127.0.0.1 - - [01/Mar/2026 01:40:25] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:40:25,431 - INFO - 127.0.0.1 - - [01/Mar/2026 01:40:25] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:40:25,435 - INFO - 127.0.0.1 - - [01/Mar/2026 01:40:25] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:40:25,701 - INFO - 127.0.0.1 - - [01/Mar/2026 01:40:25] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:40:25,713 - INFO - 127.0.0.1 - - [01/Mar/2026 01:40:25] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:40:25,716 - INFO - 127.0.0.1 - - [01/Mar/2026 01:40:25] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:40:25,829 - INFO - 127.0.0.1 - - [01/Mar/2026 01:40:25] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:40:25,840 - INFO - 127.0.0.1 - - [01/Mar/2026 01:40:25] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:40:25,843 - INFO - 127.0.0.1 - - [01/Mar/2026 01:40:25] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:42:10,159 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:10] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:42:10,183 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:10] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:42:10,190 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:10] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:42:13,922 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:13] "OPTIONS /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:42:13,928 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:13] "POST /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:42:18,061 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:18] "OPTIONS /capture-analysis HTTP/1.1" 200 -
+2026-03-01 01:42:18,066 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:18] "POST /capture-analysis HTTP/1.1" 200 -
+2026-03-01 01:42:21,030 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:21] "OPTIONS /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:42:21,048 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:21] "POST /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:42:21,876 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:21] "OPTIONS /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:42:21,883 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:21] "POST /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:42:22,640 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:22] "OPTIONS /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:42:22,644 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:22] "POST /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:42:24,065 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:24] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:42:24,070 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:24] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:42:25,358 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:25] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:42:25,363 - INFO - Received /move request. Data: {'move': 'f2f4'}
+2026-03-01 01:42:25,363 - INFO - User move processed. New FEN: rnbqkbnr/pppppppp/8/8/5P2/8/PPPPP1PP/RNBQKBNR b KQkq - 0 1
+2026-03-01 01:42:25,365 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:42:25,365 - INFO - alphabeta_cpu_move called. FEN: rnbqkbnr/pppppppp/8/8/5P2/8/PPPPP1PP/RNBQKBNR b KQkq - 0 1
+2026-03-01 01:42:25,365 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:42:25,366 - DEBUG - maximizing_player = True
+2026-03-01 01:42:25,367 - DEBUG - Moves to evaluate: 20
+2026-03-01 01:42:25,515 - INFO - Selected move: e7e5 with score 1.0
+2026-03-01 01:42:25,517 - INFO - CPU Move committed: e7e5. Time taken: 0.15s. New FEN: rnbqkbnr/pppp1ppp/8/4p3/5P2/8/PPPPP1PP/RNBQKBNR w KQkq - 0 2
+2026-03-01 01:42:25,517 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:25] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:42:27,060 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:27] "OPTIONS /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:42:27,079 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:27] "POST /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:42:30,966 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:30] "OPTIONS /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:42:31,000 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:31] "POST /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:42:34,237 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:34] "OPTIONS /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:42:34,243 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:34] "POST /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:42:35,718 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:35] "OPTIONS /capture-analysis HTTP/1.1" 200 -
+2026-03-01 01:42:35,724 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:35] "POST /capture-analysis HTTP/1.1" 200 -
+2026-03-01 01:42:38,365 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:38] "OPTIONS /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:42:38,370 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:38] "POST /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:42:42,112 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:42] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:42:42,117 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:42] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:42:42,242 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:42] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:42:42,246 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:42] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:42:45,007 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:45] "OPTIONS /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:42:45,089 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:45] "POST /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:42:46,955 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:46] "OPTIONS /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:42:46,960 - INFO - 127.0.0.1 - - [01/Mar/2026 01:42:46] "POST /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:43:13,363 - INFO - 127.0.0.1 - - [01/Mar/2026 01:43:13] "OPTIONS /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:43:13,368 - INFO - 127.0.0.1 - - [01/Mar/2026 01:43:13] "POST /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:44:29,650 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:29] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:44:29,662 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:29] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:44:29,666 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:29] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:44:32,954 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:32] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:44:32,981 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:32] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:44:32,987 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:32] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:44:41,539 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:41] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:44:41,563 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:41] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:44:41,573 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:41] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:44:41,889 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:41] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:44:41,907 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:41] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:44:41,911 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:41] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:44:43,121 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:43] "OPTIONS /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:44:43,126 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:43] "POST /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:44:43,960 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:43] "OPTIONS /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:44:43,964 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:43] "POST /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:44:45,244 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:45] "OPTIONS /capture-analysis HTTP/1.1" 200 -
+2026-03-01 01:44:45,252 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:45] "POST /capture-analysis HTTP/1.1" 200 -
+2026-03-01 01:44:49,177 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:49] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:44:49,180 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:49] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:44:53,681 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:53] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:44:53,716 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:53] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:44:53,724 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:53] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:44:56,035 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:56] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:44:56,043 - INFO - 127.0.0.1 - - [01/Mar/2026 01:44:56] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:45:17,829 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:17] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:45:17,878 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:17] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:45:17,885 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:17] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:45:18,294 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:18] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:45:18,306 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:18] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:45:18,312 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:18] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:45:18,512 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:18] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:45:18,525 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:18] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:45:18,531 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:18] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:45:18,690 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:18] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:45:18,701 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:18] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:45:18,710 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:18] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:45:20,836 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:20] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:45:20,842 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:20] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:45:28,101 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:28] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:45:28,143 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:28] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:45:28,150 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:28] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:45:28,505 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:28] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:45:28,521 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:28] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:45:28,528 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:28] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:45:29,648 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:29] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:45:29,653 - INFO - 127.0.0.1 - - [01/Mar/2026 01:45:29] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:46:40,597 - INFO - 127.0.0.1 - - [01/Mar/2026 01:46:40] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:46:40,614 - INFO - 127.0.0.1 - - [01/Mar/2026 01:46:40] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:46:40,618 - INFO - 127.0.0.1 - - [01/Mar/2026 01:46:40] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:46:42,108 - INFO - 127.0.0.1 - - [01/Mar/2026 01:46:42] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:46:42,111 - INFO - 127.0.0.1 - - [01/Mar/2026 01:46:42] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:46:42,329 - INFO - 127.0.0.1 - - [01/Mar/2026 01:46:42] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:46:42,332 - INFO - 127.0.0.1 - - [01/Mar/2026 01:46:42] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:48:25,128 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:25] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:48:25,143 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:25] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:25,147 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:25] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:25,712 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:25] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:48:25,725 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:25] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:25,728 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:25] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:48,220 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:48] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:48:48,232 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:48] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:48,236 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:48] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:48,636 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:48] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:48:48,653 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:48] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:48,656 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:48] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:48,823 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:48] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:48:48,842 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:48] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:48,847 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:48] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:48,985 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:48] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:48:49,001 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:49] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:49,007 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:49] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:49,182 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:49] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:48:49,193 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:49] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:49,196 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:49] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:49,452 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:49] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:48:49,459 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:49] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:49,463 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:49] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:49,640 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:49] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:48:49,651 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:49] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:49,656 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:49] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:49,816 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:49] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:48:49,827 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:49] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:49,830 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:49] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:50,003 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:50] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:48:50,016 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:50] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:50,019 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:50] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:59,428 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:59] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:48:59,435 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:59] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:59,438 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:59] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:59,753 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:59] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:48:59,771 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:59] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:48:59,777 - INFO - 127.0.0.1 - - [01/Mar/2026 01:48:59] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:49:00,007 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:00] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:49:00,018 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:00] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:49:00,021 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:00] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:49:00,224 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:00] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:49:00,230 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:00] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:49:00,235 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:00] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:49:02,775 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:02] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:49:02,778 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:02] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:49:36,996 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:36] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:49:36,999 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:36] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:49:38,755 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:38] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:49:38,758 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:38] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:49:38,797 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:38] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:49:38,801 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:38] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:49:42,040 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:42] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:49:42,043 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:42] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:49:45,459 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:45] "OPTIONS /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:49:45,493 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:45] "POST /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:49:52,058 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:52] "OPTIONS /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:49:52,061 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:52] "POST /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:49:59,893 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:59] "OPTIONS /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:49:59,896 - INFO - 127.0.0.1 - - [01/Mar/2026 01:49:59] "POST /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:50:09,901 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:09] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:50:09,912 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:09] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:50:09,915 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:09] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:50:10,108 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:10] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:50:10,115 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:10] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:50:10,119 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:10] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:50:10,310 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:10] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:50:10,321 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:10] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:50:10,324 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:10] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:50:12,315 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:12] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:50:12,318 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:12] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:50:14,026 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:14] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:50:14,028 - INFO - Received /move request. Data: {'move': 'e2e4'}
+2026-03-01 01:50:14,028 - INFO - User move processed. New FEN: rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1
+2026-03-01 01:50:14,029 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:50:14,029 - INFO - alphabeta_cpu_move called. FEN: rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1
+2026-03-01 01:50:14,029 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:50:14,029 - DEBUG - maximizing_player = True
+2026-03-01 01:50:14,030 - DEBUG - Moves to evaluate: 20
+2026-03-01 01:50:14,136 - INFO - Selected move: g8f6 with score 0.0
+2026-03-01 01:50:14,136 - INFO - CPU Move committed: g8f6. Time taken: 0.11s. New FEN: rnbqkb1r/pppppppp/5n2/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 1 2
+2026-03-01 01:50:14,136 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:14] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:50:16,335 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:16] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:50:16,338 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:16] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:50:18,022 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:18] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:50:18,026 - INFO - Received /move request. Data: {'move': 'g1f3'}
+2026-03-01 01:50:18,026 - INFO - User move processed. New FEN: rnbqkb1r/pppppppp/5n2/8/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 2 2
+2026-03-01 01:50:18,028 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:50:18,028 - INFO - alphabeta_cpu_move called. FEN: rnbqkb1r/pppppppp/5n2/8/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 2 2
+2026-03-01 01:50:18,028 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:50:18,028 - DEBUG - maximizing_player = True
+2026-03-01 01:50:18,028 - DEBUG - Moves to evaluate: 22
+2026-03-01 01:50:18,117 - INFO - Selected move: f6e4 with score 1.5
+2026-03-01 01:50:18,118 - INFO - CPU Move committed: f6e4. Time taken: 0.09s. New FEN: rnbqkb1r/pppppppp/8/8/4n3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3
+2026-03-01 01:50:18,118 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:18] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:50:19,664 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:19] "OPTIONS /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:50:19,670 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:19] "POST /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:50:24,321 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:24] "OPTIONS /capture-analysis HTTP/1.1" 200 -
+2026-03-01 01:50:24,325 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:24] "POST /capture-analysis HTTP/1.1" 200 -
+2026-03-01 01:50:25,591 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:25] "OPTIONS /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:50:25,613 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:25] "POST /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:50:26,340 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:26] "OPTIONS /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:50:26,344 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:26] "POST /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:50:30,210 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:30] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:50:30,213 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:30] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:50:31,049 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:31] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:50:31,052 - INFO - Received /move request. Data: {'move': 'd2d3'}
+2026-03-01 01:50:31,054 - INFO - User move processed. New FEN: rnbqkb1r/pppppppp/8/8/4n3/3P1N2/PPP2PPP/RNBQKB1R b KQkq - 0 3
+2026-03-01 01:50:31,054 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:50:31,054 - INFO - alphabeta_cpu_move called. FEN: rnbqkb1r/pppppppp/8/8/4n3/3P1N2/PPP2PPP/RNBQKB1R b KQkq - 0 3
+2026-03-01 01:50:31,054 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:50:31,055 - DEBUG - maximizing_player = True
+2026-03-01 01:50:31,055 - DEBUG - Moves to evaluate: 27
+2026-03-01 01:50:31,199 - INFO - Selected move: e4c5 with score 2.0
+2026-03-01 01:50:31,200 - INFO - CPU Move committed: e4c5. Time taken: 0.15s. New FEN: rnbqkb1r/pppppppp/8/2n5/8/3P1N2/PPP2PPP/RNBQKB1R w KQkq - 1 4
+2026-03-01 01:50:31,200 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:31] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:50:33,631 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:33] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:50:33,634 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:33] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:50:34,816 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:34] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:50:34,820 - INFO - Received /move request. Data: {'move': 'c1e3'}
+2026-03-01 01:50:34,821 - INFO - User move processed. New FEN: rnbqkb1r/pppppppp/8/2n5/8/3PBN2/PPP2PPP/RN1QKB1R b KQkq - 2 4
+2026-03-01 01:50:34,822 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:50:34,822 - INFO - alphabeta_cpu_move called. FEN: rnbqkb1r/pppppppp/8/2n5/8/3PBN2/PPP2PPP/RN1QKB1R b KQkq - 2 4
+2026-03-01 01:50:34,822 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:50:34,822 - DEBUG - maximizing_player = True
+2026-03-01 01:50:34,823 - DEBUG - Moves to evaluate: 24
+2026-03-01 01:50:34,906 - INFO - Selected move: e7e5 with score 1.5
+2026-03-01 01:50:34,907 - INFO - CPU Move committed: e7e5. Time taken: 0.09s. New FEN: rnbqkb1r/pppp1ppp/8/2n1p3/8/3PBN2/PPP2PPP/RN1QKB1R w KQkq - 0 5
+2026-03-01 01:50:34,908 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:34] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:50:36,719 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:36] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:50:36,721 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:36] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:50:37,982 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:37] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:50:37,985 - INFO - Received /move request. Data: {'move': 'e3c5'}
+2026-03-01 01:50:37,986 - INFO - User move processed. New FEN: rnbqkb1r/pppp1ppp/8/2B1p3/8/3P1N2/PPP2PPP/RN1QKB1R b KQkq - 0 5
+2026-03-01 01:50:37,986 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:50:37,986 - INFO - alphabeta_cpu_move called. FEN: rnbqkb1r/pppp1ppp/8/2B1p3/8/3P1N2/PPP2PPP/RN1QKB1R b KQkq - 0 5
+2026-03-01 01:50:37,987 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:50:37,987 - DEBUG - maximizing_player = True
+2026-03-01 01:50:37,987 - DEBUG - Moves to evaluate: 24
+2026-03-01 01:50:38,104 - INFO - Selected move: f8c5 with score 2.5
+2026-03-01 01:50:38,104 - INFO - CPU Move committed: f8c5. Time taken: 0.12s. New FEN: rnbqk2r/pppp1ppp/8/2b1p3/8/3P1N2/PPP2PPP/RN1QKB1R w KQkq - 0 6
+2026-03-01 01:50:38,105 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:38] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:50:40,567 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:40] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:50:40,570 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:40] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:50:42,762 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:42] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:50:42,765 - INFO - Received /move request. Data: {'move': 'b1d2'}
+2026-03-01 01:50:42,765 - INFO - User move processed. New FEN: rnbqk2r/pppp1ppp/8/2b1p3/8/3P1N2/PPPN1PPP/R2QKB1R b KQkq - 1 6
+2026-03-01 01:50:42,766 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:50:42,766 - INFO - alphabeta_cpu_move called. FEN: rnbqk2r/pppp1ppp/8/2b1p3/8/3P1N2/PPPN1PPP/R2QKB1R b KQkq - 1 6
+2026-03-01 01:50:42,767 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:50:42,767 - DEBUG - maximizing_player = True
+2026-03-01 01:50:42,768 - DEBUG - Moves to evaluate: 34
+2026-03-01 01:50:43,034 - INFO - Selected move: d8f6 with score 4.0
+2026-03-01 01:50:43,034 - INFO - CPU Move committed: d8f6. Time taken: 0.27s. New FEN: rnb1k2r/pppp1ppp/5q2/2b1p3/8/3P1N2/PPPN1PPP/R2QKB1R w KQkq - 2 7
+2026-03-01 01:50:43,035 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:43] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:50:44,709 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:44] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:50:44,711 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:44] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:50:46,558 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:46] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:50:46,561 - INFO - Received /move request. Data: {'move': 'f3h4'}
+2026-03-01 01:50:46,562 - INFO - User move processed. New FEN: rnb1k2r/pppp1ppp/5q2/2b1p3/7N/3P4/PPPN1PPP/R2QKB1R b KQkq - 3 7
+2026-03-01 01:50:46,562 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:50:46,562 - INFO - alphabeta_cpu_move called. FEN: rnb1k2r/pppp1ppp/5q2/2b1p3/7N/3P4/PPPN1PPP/R2QKB1R b KQkq - 3 7
+2026-03-01 01:50:46,562 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:50:46,562 - DEBUG - maximizing_player = True
+2026-03-01 01:50:46,563 - DEBUG - Moves to evaluate: 44
+2026-03-01 01:50:46,756 - INFO - Selected move: f6f2 with score 10000
+2026-03-01 01:50:46,756 - INFO - CPU Move committed: f6f2. Time taken: 0.19s. New FEN: rnb1k2r/pppp1ppp/8/2b1p3/7N/3P4/PPPN1qPP/R2QKB1R w KQkq - 0 8
+2026-03-01 01:50:46,757 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:46] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:50:53,037 - INFO - 127.0.0.1 - - [01/Mar/2026 01:50:53] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:51:11,836 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:11] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:51:11,840 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:11] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:51:11,900 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:11] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:51:11,903 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:11] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:51:14,337 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:14] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:51:14,340 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:14] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:51:15,713 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:15] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:51:15,717 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:15] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:51:16,650 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:16] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:51:16,653 - INFO - Received /move request. Data: {'move': 'e2e4'}
+2026-03-01 01:51:16,653 - INFO - User move processed. New FEN: rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1
+2026-03-01 01:51:16,653 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 5
+2026-03-01 01:51:16,653 - INFO - alphabeta_cpu_move called. FEN: rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1
+2026-03-01 01:51:16,653 - DEBUG - Turn: WHITE, depth: 5
+2026-03-01 01:51:16,654 - DEBUG - maximizing_player = True
+2026-03-01 01:51:16,654 - DEBUG - Moves to evaluate: 20
+2026-03-01 01:51:20,630 - INFO - Selected move: e7e5 with score 2.0
+2026-03-01 01:51:20,630 - INFO - CPU Move committed: e7e5. Time taken: 3.98s. New FEN: rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2
+2026-03-01 01:51:20,630 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:20] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:51:24,941 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:24] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:51:27,069 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:27] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:51:27,071 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:27] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:51:28,393 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:28] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:51:28,396 - INFO - Received /move request. Data: {'move': 'e2e4'}
+2026-03-01 01:51:28,397 - INFO - User move processed. New FEN: rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1
+2026-03-01 01:51:28,397 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 5
+2026-03-01 01:51:28,397 - INFO - alphabeta_cpu_move called. FEN: rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1
+2026-03-01 01:51:28,398 - DEBUG - Turn: WHITE, depth: 5
+2026-03-01 01:51:28,398 - DEBUG - maximizing_player = True
+2026-03-01 01:51:28,399 - DEBUG - Moves to evaluate: 20
+2026-03-01 01:51:31,362 - INFO - Selected move: e7e5 with score 2.0
+2026-03-01 01:51:31,363 - INFO - CPU Move committed: e7e5. Time taken: 2.97s. New FEN: rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2
+2026-03-01 01:51:31,364 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:31] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:51:45,587 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:45] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:51:45,605 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:45] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:51:45,611 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:45] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:51:45,888 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:45] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:51:45,902 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:45] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:51:45,906 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:45] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:51:46,148 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:46] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:51:46,161 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:46] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:51:46,165 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:46] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:51:46,303 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:46] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:51:46,318 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:46] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:51:46,320 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:46] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:51:46,498 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:46] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:51:46,507 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:46] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:51:46,511 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:46] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:51:48,633 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:48] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:51:48,636 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:48] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:51:49,923 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:49] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:51:49,926 - INFO - Received /move request. Data: {'move': 'e2e4'}
+2026-03-01 01:51:49,926 - INFO - User move processed. New FEN: rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1
+2026-03-01 01:51:49,926 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:51:49,927 - INFO - alphabeta_cpu_move called. FEN: rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1
+2026-03-01 01:51:49,927 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:51:49,927 - DEBUG - maximizing_player = True
+2026-03-01 01:51:49,927 - DEBUG - Moves to evaluate: 20
+2026-03-01 01:51:50,015 - INFO - Selected move: g8f6 with score 0.0
+2026-03-01 01:51:50,015 - INFO - CPU Move committed: g8f6. Time taken: 0.09s. New FEN: rnbqkb1r/pppppppp/5n2/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 1 2
+2026-03-01 01:51:50,016 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:50] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:51:57,332 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:57] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:51:57,334 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:57] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:51:58,791 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:58] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:51:58,795 - INFO - Received /move request. Data: {'move': 'g1f3'}
+2026-03-01 01:51:58,795 - INFO - User move processed. New FEN: rnbqkb1r/pppppppp/5n2/8/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 2 2
+2026-03-01 01:51:58,796 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:51:58,796 - INFO - alphabeta_cpu_move called. FEN: rnbqkb1r/pppppppp/5n2/8/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 2 2
+2026-03-01 01:51:58,796 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:51:58,796 - DEBUG - maximizing_player = True
+2026-03-01 01:51:58,797 - DEBUG - Moves to evaluate: 22
+2026-03-01 01:51:58,871 - INFO - Selected move: f6e4 with score 1.5
+2026-03-01 01:51:58,872 - INFO - CPU Move committed: f6e4. Time taken: 0.08s. New FEN: rnbqkb1r/pppppppp/8/8/4n3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3
+2026-03-01 01:51:58,872 - INFO - 127.0.0.1 - - [01/Mar/2026 01:51:58] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:52:08,835 - INFO - 127.0.0.1 - - [01/Mar/2026 01:52:08] "OPTIONS /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:52:08,838 - INFO - 127.0.0.1 - - [01/Mar/2026 01:52:08] "POST /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 01:52:11,553 - INFO - 127.0.0.1 - - [01/Mar/2026 01:52:11] "OPTIONS /capture-analysis HTTP/1.1" 200 -
+2026-03-01 01:52:11,556 - INFO - 127.0.0.1 - - [01/Mar/2026 01:52:11] "POST /capture-analysis HTTP/1.1" 200 -
+2026-03-01 01:52:14,047 - INFO - 127.0.0.1 - - [01/Mar/2026 01:52:14] "OPTIONS /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:52:14,052 - INFO - 127.0.0.1 - - [01/Mar/2026 01:52:14] "POST /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:53:29,217 - INFO -  * Detected change in 'E:\\4th_sem\\DAA\\hasini\\Hasini_final (2)\\Hasini_final\\Hasini_final\\backend\\app.py', reloading
+2026-03-01 01:53:29,257 - INFO -  * Restarting with stat
+2026-03-01 01:53:29,526 - WARNING -  * Debugger is active!
+2026-03-01 01:53:29,532 - INFO -  * Debugger PIN: 110-149-824
+2026-03-01 01:54:13,312 - INFO -  * Detected change in 'E:\\4th_sem\\DAA\\hasini\\Hasini_final (2)\\Hasini_final\\Hasini_final\\backend\\app.py', reloading
+2026-03-01 01:54:13,338 - INFO -  * Restarting with stat
+2026-03-01 01:54:13,580 - WARNING -  * Debugger is active!
+2026-03-01 01:54:13,583 - INFO -  * Debugger PIN: 110-149-824
+2026-03-01 01:54:28,600 - INFO - 127.0.0.1 - - [01/Mar/2026 01:54:28] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:54:28,614 - INFO - 127.0.0.1 - - [01/Mar/2026 01:54:28] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:54:28,619 - INFO - 127.0.0.1 - - [01/Mar/2026 01:54:28] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:54:31,275 - INFO - 127.0.0.1 - - [01/Mar/2026 01:54:31] "OPTIONS /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:54:31,280 - INFO - 127.0.0.1 - - [01/Mar/2026 01:54:31] "POST /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 01:54:37,876 - INFO - 127.0.0.1 - - [01/Mar/2026 01:54:37] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:54:37,883 - INFO - 127.0.0.1 - - [01/Mar/2026 01:54:37] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:54:37,886 - INFO - 127.0.0.1 - - [01/Mar/2026 01:54:37] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:54:38,223 - INFO - 127.0.0.1 - - [01/Mar/2026 01:54:38] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:54:38,229 - INFO - 127.0.0.1 - - [01/Mar/2026 01:54:38] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:54:38,232 - INFO - 127.0.0.1 - - [01/Mar/2026 01:54:38] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:54:38,430 - INFO - 127.0.0.1 - - [01/Mar/2026 01:54:38] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:54:38,440 - INFO - 127.0.0.1 - - [01/Mar/2026 01:54:38] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:54:38,444 - INFO - 127.0.0.1 - - [01/Mar/2026 01:54:38] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:54:58,499 - INFO - 127.0.0.1 - - [01/Mar/2026 01:54:58] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:54:58,502 - INFO - 127.0.0.1 - - [01/Mar/2026 01:54:58] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:54:59,838 - INFO - 127.0.0.1 - - [01/Mar/2026 01:54:59] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:54:59,841 - INFO - Received /move request. Data: {'move': 'e2e4'}
+2026-03-01 01:54:59,841 - INFO - User move processed. New FEN: rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1
+2026-03-01 01:54:59,841 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:54:59,841 - INFO - alphabeta_cpu_move called. FEN: rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1
+2026-03-01 01:54:59,841 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:54:59,841 - DEBUG - maximizing_player = True
+2026-03-01 01:54:59,841 - DEBUG - Moves to evaluate: 20
+2026-03-01 01:54:59,917 - INFO - Selected move: g8f6 with score 0.0
+2026-03-01 01:54:59,918 - INFO - CPU Move committed: g8f6. Time taken: 0.08s. New FEN: rnbqkb1r/pppppppp/5n2/8/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 1 2
+2026-03-01 01:54:59,918 - INFO - 127.0.0.1 - - [01/Mar/2026 01:54:59] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:55:02,288 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:02] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:02,291 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:02] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:04,005 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:04] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:04,008 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:04] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:08,452 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:08] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:08,457 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:08] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:11,415 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:11] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:11,418 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:11] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:12,744 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:12] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:55:12,746 - INFO - Received /move request. Data: {'move': 'b1c3'}
+2026-03-01 01:55:12,746 - INFO - User move processed. New FEN: rnbqkb1r/pppppppp/5n2/8/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq - 2 2
+2026-03-01 01:55:12,746 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:55:12,746 - INFO - alphabeta_cpu_move called. FEN: rnbqkb1r/pppppppp/5n2/8/4P3/2N5/PPPP1PPP/R1BQKBNR b KQkq - 2 2
+2026-03-01 01:55:12,746 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:55:12,746 - DEBUG - maximizing_player = True
+2026-03-01 01:55:12,747 - DEBUG - Moves to evaluate: 22
+2026-03-01 01:55:12,844 - INFO - Selected move: e7e5 with score 1.5
+2026-03-01 01:55:12,844 - INFO - CPU Move committed: e7e5. Time taken: 0.10s. New FEN: rnbqkb1r/pppp1ppp/5n2/4p3/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 0 3
+2026-03-01 01:55:12,845 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:12] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:55:19,916 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:19] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:19,919 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:19] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:21,256 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:21] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:55:21,261 - INFO - Received /move request. Data: {'move': 'g1f3'}
+2026-03-01 01:55:21,261 - INFO - User move processed. New FEN: rnbqkb1r/pppp1ppp/5n2/4p3/4P3/2N2N2/PPPP1PPP/R1BQKB1R b KQkq - 1 3
+2026-03-01 01:55:21,261 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:55:21,261 - INFO - alphabeta_cpu_move called. FEN: rnbqkb1r/pppp1ppp/5n2/4p3/4P3/2N2N2/PPPP1PPP/R1BQKB1R b KQkq - 1 3
+2026-03-01 01:55:21,262 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:55:21,262 - DEBUG - maximizing_player = True
+2026-03-01 01:55:21,263 - DEBUG - Moves to evaluate: 27
+2026-03-01 01:55:21,461 - INFO - Selected move: f8b4 with score 2.0
+2026-03-01 01:55:21,461 - INFO - CPU Move committed: f8b4. Time taken: 0.20s. New FEN: rnbqk2r/pppp1ppp/5n2/4p3/1b2P3/2N2N2/PPPP1PPP/R1BQKB1R w KQkq - 2 4
+2026-03-01 01:55:21,462 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:21] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:55:24,180 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:24] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:24,183 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:24] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:25,519 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:25] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:55:25,521 - INFO - Received /move request. Data: {'move': 'a2a3'}
+2026-03-01 01:55:25,522 - INFO - User move processed. New FEN: rnbqk2r/pppp1ppp/5n2/4p3/1b2P3/P1N2N2/1PPP1PPP/R1BQKB1R b KQkq - 0 4
+2026-03-01 01:55:25,523 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:55:25,523 - INFO - alphabeta_cpu_move called. FEN: rnbqk2r/pppp1ppp/5n2/4p3/1b2P3/P1N2N2/1PPP1PPP/R1BQKB1R b KQkq - 0 4
+2026-03-01 01:55:25,523 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:55:25,523 - DEBUG - maximizing_player = True
+2026-03-01 01:55:25,523 - DEBUG - Moves to evaluate: 32
+2026-03-01 01:55:25,704 - INFO - Selected move: b4c3 with score 2.0
+2026-03-01 01:55:25,705 - INFO - CPU Move committed: b4c3. Time taken: 0.18s. New FEN: rnbqk2r/pppp1ppp/5n2/4p3/4P3/P1b2N2/1PPP1PPP/R1BQKB1R w KQkq - 0 5
+2026-03-01 01:55:25,706 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:25] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:55:27,932 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:27] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:27,935 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:27] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:28,896 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:28] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:28,898 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:28] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:30,250 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:30] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:55:30,252 - INFO - Received /move request. Data: {'move': 'b2c3'}
+2026-03-01 01:55:30,252 - INFO - User move processed. New FEN: rnbqk2r/pppp1ppp/5n2/4p3/4P3/P1P2N2/2PP1PPP/R1BQKB1R b KQkq - 0 5
+2026-03-01 01:55:30,252 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:55:30,252 - INFO - alphabeta_cpu_move called. FEN: rnbqk2r/pppp1ppp/5n2/4p3/4P3/P1P2N2/2PP1PPP/R1BQKB1R b KQkq - 0 5
+2026-03-01 01:55:30,253 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:55:30,253 - DEBUG - maximizing_player = True
+2026-03-01 01:55:30,253 - DEBUG - Moves to evaluate: 25
+2026-03-01 01:55:30,372 - INFO - Selected move: d8e7 with score 1.5
+2026-03-01 01:55:30,372 - INFO - CPU Move committed: d8e7. Time taken: 0.12s. New FEN: rnb1k2r/ppppqppp/5n2/4p3/4P3/P1P2N2/2PP1PPP/R1BQKB1R w KQkq - 1 6
+2026-03-01 01:55:30,373 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:30] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:55:33,575 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:33] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:33,578 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:33] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:36,706 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:36] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:36,709 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:36] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:37,835 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:37] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:37,836 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:37] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:39,314 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:39] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:39,316 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:39] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:40,779 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:40] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:40,781 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:40] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:42,678 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:42] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:42,681 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:42] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:47,371 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:47] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:47,374 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:47] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:52,126 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:52] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:52,129 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:52] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:54,949 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:54] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:55:54,951 - INFO - Received /move request. Data: {'move': 'f3g5'}
+2026-03-01 01:55:54,953 - INFO - User move processed. New FEN: rnb1k2r/ppppqppp/5n2/4p1N1/4P3/P1P5/2PP1PPP/R1BQKB1R b KQkq - 2 6
+2026-03-01 01:55:54,953 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:55:54,953 - INFO - alphabeta_cpu_move called. FEN: rnb1k2r/ppppqppp/5n2/4p1N1/4P3/P1P5/2PP1PPP/R1BQKB1R b KQkq - 2 6
+2026-03-01 01:55:54,953 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:55:54,953 - DEBUG - maximizing_player = True
+2026-03-01 01:55:54,954 - DEBUG - Moves to evaluate: 30
+2026-03-01 01:55:55,206 - INFO - Selected move: e7c5 with score 2.5
+2026-03-01 01:55:55,206 - INFO - CPU Move committed: e7c5. Time taken: 0.26s. New FEN: rnb1k2r/pppp1ppp/5n2/2q1p1N1/4P3/P1P5/2PP1PPP/R1BQKB1R w KQkq - 3 7
+2026-03-01 01:55:55,207 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:55] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:55:57,276 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:57] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:55:57,280 - INFO - 127.0.0.1 - - [01/Mar/2026 01:55:57] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:56:02,681 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:02] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:56:02,684 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:02] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:56:04,030 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:04] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:56:04,033 - INFO - Received /move request. Data: {'move': 'd2d4'}
+2026-03-01 01:56:04,033 - INFO - User move processed. New FEN: rnb1k2r/pppp1ppp/5n2/2q1p1N1/3PP3/P1P5/2P2PPP/R1BQKB1R b KQkq - 0 7
+2026-03-01 01:56:04,034 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:56:04,034 - INFO - alphabeta_cpu_move called. FEN: rnb1k2r/pppp1ppp/5n2/2q1p1N1/3PP3/P1P5/2P2PPP/R1BQKB1R b KQkq - 0 7
+2026-03-01 01:56:04,034 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:56:04,034 - DEBUG - maximizing_player = True
+2026-03-01 01:56:04,035 - DEBUG - Moves to evaluate: 37
+2026-03-01 01:56:04,243 - INFO - Selected move: c5c3 with score 5.5
+2026-03-01 01:56:04,244 - INFO - CPU Move committed: c5c3. Time taken: 0.21s. New FEN: rnb1k2r/pppp1ppp/5n2/4p1N1/3PP3/P1q5/2P2PPP/R1BQKB1R w KQkq - 0 8
+2026-03-01 01:56:04,245 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:04] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:56:07,393 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:07] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:56:07,395 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:07] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:56:09,443 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:09] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:56:09,445 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:09] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:56:10,779 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:10] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:56:10,783 - INFO - Received /move request. Data: {'move': 'c1d2'}
+2026-03-01 01:56:10,784 - INFO - User move processed. New FEN: rnb1k2r/pppp1ppp/5n2/4p1N1/3PP3/P1q5/2PB1PPP/R2QKB1R b KQkq - 1 8
+2026-03-01 01:56:10,784 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:56:10,784 - INFO - alphabeta_cpu_move called. FEN: rnb1k2r/pppp1ppp/5n2/4p1N1/3PP3/P1q5/2PB1PPP/R2QKB1R b KQkq - 1 8
+2026-03-01 01:56:10,784 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:56:10,784 - DEBUG - maximizing_player = True
+2026-03-01 01:56:10,785 - DEBUG - Moves to evaluate: 42
+2026-03-01 01:56:11,064 - INFO - Selected move: c3d4 with score 6.5
+2026-03-01 01:56:11,065 - INFO - CPU Move committed: c3d4. Time taken: 0.28s. New FEN: rnb1k2r/pppp1ppp/5n2/4p1N1/3qP3/P7/2PB1PPP/R2QKB1R w KQkq - 0 9
+2026-03-01 01:56:11,065 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:11] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:56:15,977 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:15] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:56:15,980 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:15] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:56:20,398 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:20] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:56:20,401 - INFO - Received /move request. Data: {'move': 'g5e6'}
+2026-03-01 01:56:20,402 - INFO - User move processed. New FEN: rnb1k2r/pppp1ppp/4Nn2/4p3/3qP3/P7/2PB1PPP/R2QKB1R b KQkq - 1 9
+2026-03-01 01:56:20,402 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:56:20,403 - INFO - alphabeta_cpu_move called. FEN: rnb1k2r/pppp1ppp/4Nn2/4p3/3qP3/P7/2PB1PPP/R2QKB1R b KQkq - 1 9
+2026-03-01 01:56:20,403 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:56:20,403 - DEBUG - maximizing_player = True
+2026-03-01 01:56:20,404 - DEBUG - Moves to evaluate: 39
+2026-03-01 01:56:20,474 - INFO - Selected move: f7e6 with score 10.0
+2026-03-01 01:56:20,475 - INFO - CPU Move committed: f7e6. Time taken: 0.07s. New FEN: rnb1k2r/pppp2pp/4pn2/4p3/3qP3/P7/2PB1PPP/R2QKB1R w KQkq - 0 10
+2026-03-01 01:56:20,476 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:20] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:56:24,135 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:24] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:56:24,137 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:24] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:56:28,102 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:28] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:56:28,103 - INFO - Received /move request. Data: {'move': 'd2e3'}
+2026-03-01 01:56:28,103 - INFO - User move processed. New FEN: rnb1k2r/pppp2pp/4pn2/4p3/3qP3/P3B3/2P2PPP/R2QKB1R b KQkq - 1 10
+2026-03-01 01:56:28,103 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:56:28,103 - INFO - alphabeta_cpu_move called. FEN: rnb1k2r/pppp2pp/4pn2/4p3/3qP3/P3B3/2P2PPP/R2QKB1R b KQkq - 1 10
+2026-03-01 01:56:28,103 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:56:28,105 - DEBUG - maximizing_player = True
+2026-03-01 01:56:28,105 - DEBUG - Moves to evaluate: 41
+2026-03-01 01:56:28,305 - INFO - Selected move: d4c3 with score 10.5
+2026-03-01 01:56:28,306 - INFO - CPU Move committed: d4c3. Time taken: 0.20s. New FEN: rnb1k2r/pppp2pp/4pn2/4p3/4P3/P1q1B3/2P2PPP/R2QKB1R w KQkq - 2 11
+2026-03-01 01:56:28,307 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:28] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:56:30,618 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:30] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:56:30,620 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:30] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:56:32,036 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:32] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:56:32,039 - INFO - Received /move request. Data: {'move': 'd1d2'}
+2026-03-01 01:56:32,039 - INFO - User move processed. New FEN: rnb1k2r/pppp2pp/4pn2/4p3/4P3/P1q1B3/2PQ1PPP/R3KB1R b KQkq - 3 11
+2026-03-01 01:56:32,041 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:56:32,041 - INFO - alphabeta_cpu_move called. FEN: rnb1k2r/pppp2pp/4pn2/4p3/4P3/P1q1B3/2PQ1PPP/R3KB1R b KQkq - 3 11
+2026-03-01 01:56:32,041 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:56:32,041 - DEBUG - maximizing_player = True
+2026-03-01 01:56:32,042 - DEBUG - Moves to evaluate: 40
+2026-03-01 01:56:32,215 - INFO - Selected move: c3d2 with score 7.0
+2026-03-01 01:56:32,215 - INFO - CPU Move committed: c3d2. Time taken: 0.18s. New FEN: rnb1k2r/pppp2pp/4pn2/4p3/4P3/P3B3/2Pq1PPP/R3KB1R w KQkq - 0 12
+2026-03-01 01:56:32,216 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:32] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:56:33,890 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:33] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:56:33,894 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:33] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:56:35,021 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:35] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:56:35,026 - INFO - Received /move request. Data: {'move': 'e1d2'}
+2026-03-01 01:56:35,026 - INFO - User move processed. New FEN: rnb1k2r/pppp2pp/4pn2/4p3/4P3/P3B3/2PK1PPP/R4B1R b kq - 0 12
+2026-03-01 01:56:35,026 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:56:35,027 - INFO - alphabeta_cpu_move called. FEN: rnb1k2r/pppp2pp/4pn2/4p3/4P3/P3B3/2PK1PPP/R4B1R b kq - 0 12
+2026-03-01 01:56:35,027 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:56:35,027 - DEBUG - maximizing_player = True
+2026-03-01 01:56:35,027 - DEBUG - Moves to evaluate: 26
+2026-03-01 01:56:35,176 - INFO - Selected move: f6e4 with score 7.5
+2026-03-01 01:56:35,177 - INFO - CPU Move committed: f6e4. Time taken: 0.15s. New FEN: rnb1k2r/pppp2pp/4p3/4p3/4n3/P3B3/2PK1PPP/R4B1R w kq - 0 13
+2026-03-01 01:56:35,177 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:35] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:56:41,275 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:41] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:56:41,289 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:41] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:56:41,291 - INFO - 127.0.0.1 - - [01/Mar/2026 01:56:41] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:57:50,216 - INFO - 127.0.0.1 - - [01/Mar/2026 01:57:50] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:57:50,235 - INFO - 127.0.0.1 - - [01/Mar/2026 01:57:50] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:57:50,237 - INFO - 127.0.0.1 - - [01/Mar/2026 01:57:50] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:57:50,643 - INFO - 127.0.0.1 - - [01/Mar/2026 01:57:50] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:57:50,661 - INFO - 127.0.0.1 - - [01/Mar/2026 01:57:50] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:57:50,664 - INFO - 127.0.0.1 - - [01/Mar/2026 01:57:50] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:57:50,884 - INFO - 127.0.0.1 - - [01/Mar/2026 01:57:50] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:57:50,889 - INFO - 127.0.0.1 - - [01/Mar/2026 01:57:50] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:57:50,893 - INFO - 127.0.0.1 - - [01/Mar/2026 01:57:50] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:57:53,755 - INFO - 127.0.0.1 - - [01/Mar/2026 01:57:53] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:57:53,758 - INFO - 127.0.0.1 - - [01/Mar/2026 01:57:53] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:57:53,824 - INFO - 127.0.0.1 - - [01/Mar/2026 01:57:53] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:57:53,828 - INFO - 127.0.0.1 - - [01/Mar/2026 01:57:53] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:57:56,108 - INFO - 127.0.0.1 - - [01/Mar/2026 01:57:56] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:57:56,110 - INFO - 127.0.0.1 - - [01/Mar/2026 01:57:56] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:57:57,376 - INFO - 127.0.0.1 - - [01/Mar/2026 01:57:57] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:57:57,380 - INFO - Received /move request. Data: {'move': 'e2e4'}
+2026-03-01 01:57:57,380 - INFO - User move processed. New FEN: rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1
+2026-03-01 01:57:57,380 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 5
+2026-03-01 01:57:57,381 - INFO - alphabeta_cpu_move called. FEN: rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1
+2026-03-01 01:57:57,381 - DEBUG - Turn: WHITE, depth: 5
+2026-03-01 01:57:57,381 - DEBUG - maximizing_player = True
+2026-03-01 01:57:57,381 - DEBUG - Moves to evaluate: 20
+2026-03-01 01:58:00,909 - INFO - Selected move: e7e5 with score 2.0
+2026-03-01 01:58:00,910 - INFO - CPU Move committed: e7e5. Time taken: 3.53s. New FEN: rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2
+2026-03-01 01:58:00,911 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:00] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:58:06,954 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:06] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:58:06,957 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:06] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:58:08,070 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:08] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:58:08,074 - INFO - Received /move request. Data: {'move': 'g1f3'}
+2026-03-01 01:58:08,074 - INFO - User move processed. New FEN: rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2
+2026-03-01 01:58:08,074 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 5
+2026-03-01 01:58:08,074 - INFO - alphabeta_cpu_move called. FEN: rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2
+2026-03-01 01:58:08,074 - DEBUG - Turn: WHITE, depth: 5
+2026-03-01 01:58:08,074 - DEBUG - maximizing_player = True
+2026-03-01 01:58:08,075 - DEBUG - Moves to evaluate: 29
+2026-03-01 01:58:11,552 - INFO - Selected move: d8f6 with score 2.0
+2026-03-01 01:58:11,553 - INFO - CPU Move committed: d8f6. Time taken: 3.48s. New FEN: rnb1kbnr/pppp1ppp/5q2/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3
+2026-03-01 01:58:11,554 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:11] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:58:44,271 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:44] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:58:44,284 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:44] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:58:44,288 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:44] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:58:44,486 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:44] "POST /reset HTTP/1.1" 200 -
+2026-03-01 01:58:44,498 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:44] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:58:44,501 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:44] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 01:58:46,634 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:46] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:58:46,638 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:46] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:58:48,093 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:48] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:58:48,096 - INFO - Received /move request. Data: {'move': 'f2f4'}
+2026-03-01 01:58:48,096 - INFO - User move processed. New FEN: rnbqkbnr/pppppppp/8/8/5P2/8/PPPPP1PP/RNBQKBNR b KQkq - 0 1
+2026-03-01 01:58:48,096 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:58:48,096 - INFO - alphabeta_cpu_move called. FEN: rnbqkbnr/pppppppp/8/8/5P2/8/PPPPP1PP/RNBQKBNR b KQkq - 0 1
+2026-03-01 01:58:48,096 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:58:48,097 - DEBUG - maximizing_player = True
+2026-03-01 01:58:48,097 - DEBUG - Moves to evaluate: 20
+2026-03-01 01:58:48,210 - INFO - Selected move: e7e5 with score 1.0
+2026-03-01 01:58:48,210 - INFO - CPU Move committed: e7e5. Time taken: 0.11s. New FEN: rnbqkbnr/pppp1ppp/8/4p3/5P2/8/PPPPP1PP/RNBQKBNR w KQkq - 0 2
+2026-03-01 01:58:48,211 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:48] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:58:50,877 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:50] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:58:50,881 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:50] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:58:51,804 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:51] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:58:51,807 - INFO - Received /move request. Data: {'move': 'g2g3'}
+2026-03-01 01:58:51,807 - INFO - User move processed. New FEN: rnbqkbnr/pppp1ppp/8/4p3/5P2/6P1/PPPPP2P/RNBQKBNR b KQkq - 0 2
+2026-03-01 01:58:51,808 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:58:51,808 - INFO - alphabeta_cpu_move called. FEN: rnbqkbnr/pppp1ppp/8/4p3/5P2/6P1/PPPPP2P/RNBQKBNR b KQkq - 0 2
+2026-03-01 01:58:51,808 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:58:51,808 - DEBUG - maximizing_player = True
+2026-03-01 01:58:51,810 - DEBUG - Moves to evaluate: 31
+2026-03-01 01:58:51,936 - INFO - Selected move: e5f4 with score 2.0
+2026-03-01 01:58:51,936 - INFO - CPU Move committed: e5f4. Time taken: 0.13s. New FEN: rnbqkbnr/pppp1ppp/8/8/5p2/6P1/PPPPP2P/RNBQKBNR w KQkq - 0 3
+2026-03-01 01:58:51,937 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:51] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:58:52,750 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:52] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:58:52,752 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:52] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:58:53,214 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:53] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:58:53,218 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:53] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:58:53,789 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:53] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:58:53,791 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:53] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 01:58:56,104 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:56] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 01:58:56,106 - INFO - Received /move request. Data: {'move': 'g3f4'}
+2026-03-01 01:58:56,106 - INFO - User move processed. New FEN: rnbqkbnr/pppp1ppp/8/8/5P2/8/PPPPP2P/RNBQKBNR b KQkq - 0 3
+2026-03-01 01:58:56,108 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 01:58:56,108 - INFO - alphabeta_cpu_move called. FEN: rnbqkbnr/pppp1ppp/8/8/5P2/8/PPPPP2P/RNBQKBNR b KQkq - 0 3
+2026-03-01 01:58:56,109 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 01:58:56,109 - DEBUG - maximizing_player = True
+2026-03-01 01:58:56,109 - DEBUG - Moves to evaluate: 29
+2026-03-01 01:58:56,199 - INFO - Selected move: d8h4 with score 10000
+2026-03-01 01:58:56,200 - INFO - CPU Move committed: d8h4. Time taken: 0.09s. New FEN: rnb1kbnr/pppp1ppp/8/8/5P1q/8/PPPPP2P/RNBQKBNR w KQkq - 1 4
+2026-03-01 01:58:56,200 - INFO - 127.0.0.1 - - [01/Mar/2026 01:58:56] "POST /move HTTP/1.1" 200 -
+2026-03-01 01:59:25,598 - INFO - 127.0.0.1 - - [01/Mar/2026 01:59:25] "POST /reset HTTP/1.1" 200 -
+2026-03-01 02:39:38,833 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-01 02:39:38,834 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-01 02:39:38,835 - INFO -  * Restarting with stat
+2026-03-01 02:39:39,144 - WARNING -  * Debugger is active!
+2026-03-01 02:39:39,148 - INFO -  * Debugger PIN: 110-149-824
+2026-03-01 02:39:53,109 - INFO - 127.0.0.1 - - [01/Mar/2026 02:39:53] "POST /reset HTTP/1.1" 200 -
+2026-03-01 02:39:53,156 - INFO - 127.0.0.1 - - [01/Mar/2026 02:39:53] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:39:53,162 - INFO - 127.0.0.1 - - [01/Mar/2026 02:39:53] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:39:55,332 - INFO - 127.0.0.1 - - [01/Mar/2026 02:39:55] "OPTIONS /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 02:39:55,338 - INFO - 127.0.0.1 - - [01/Mar/2026 02:39:55] "POST /checkmate-solver HTTP/1.1" 200 -
+2026-03-01 02:39:57,615 - INFO - 127.0.0.1 - - [01/Mar/2026 02:39:57] "OPTIONS /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 02:39:57,620 - INFO - 127.0.0.1 - - [01/Mar/2026 02:39:57] "POST /solution-enumerator HTTP/1.1" 200 -
+2026-03-01 02:39:59,016 - INFO - 127.0.0.1 - - [01/Mar/2026 02:39:59] "OPTIONS /center-control-analysis HTTP/1.1" 200 -
+2026-03-01 02:39:59,484 - INFO - 127.0.0.1 - - [01/Mar/2026 02:39:59] "POST /center-control-analysis HTTP/1.1" 200 -
+2026-03-01 02:40:42,635 - INFO -  * Detected change in 'E:\\4th_sem\\DAA\\hasini\\Hasini_final (2)\\Hasini_final\\Hasini_final\\backend\\backtracking_variants.py', reloading
+2026-03-01 02:40:42,673 - INFO -  * Restarting with stat
+2026-03-01 02:40:42,984 - WARNING -  * Debugger is active!
+2026-03-01 02:40:42,989 - INFO -  * Debugger PIN: 110-149-824
+2026-03-01 02:41:01,457 - INFO -  * Detected change in 'E:\\4th_sem\\DAA\\hasini\\Hasini_final (2)\\Hasini_final\\Hasini_final\\backend\\app.py', reloading
+2026-03-01 02:41:01,492 - INFO -  * Restarting with stat
+2026-03-01 02:41:01,804 - WARNING -  * Debugger is active!
+2026-03-01 02:41:01,810 - INFO -  * Debugger PIN: 110-149-824
+2026-03-01 02:41:19,397 - INFO -  * Detected change in 'E:\\4th_sem\\DAA\\hasini\\Hasini_final (2)\\Hasini_final\\Hasini_final\\backend\\app.py', reloading
+2026-03-01 02:41:19,437 - INFO -  * Restarting with stat
+2026-03-01 02:41:19,734 - WARNING -  * Debugger is active!
+2026-03-01 02:41:19,737 - INFO -  * Debugger PIN: 110-149-824
+2026-03-01 02:44:56,905 - INFO - 127.0.0.1 - - [01/Mar/2026 02:44:56] "POST /reset HTTP/1.1" 200 -
+2026-03-01 02:44:56,970 - INFO - 127.0.0.1 - - [01/Mar/2026 02:44:56] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:44:56,975 - INFO - 127.0.0.1 - - [01/Mar/2026 02:44:56] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:44:57,493 - INFO - 127.0.0.1 - - [01/Mar/2026 02:44:57] "POST /reset HTTP/1.1" 200 -
+2026-03-01 02:44:57,515 - INFO - 127.0.0.1 - - [01/Mar/2026 02:44:57] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:44:57,521 - INFO - 127.0.0.1 - - [01/Mar/2026 02:44:57] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:44:58,863 - INFO - 127.0.0.1 - - [01/Mar/2026 02:44:58] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:44:58,867 - INFO - 127.0.0.1 - - [01/Mar/2026 02:44:58] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:45:01,172 - INFO - 127.0.0.1 - - [01/Mar/2026 02:45:01] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:45:01,179 - INFO - 127.0.0.1 - - [01/Mar/2026 02:45:01] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:45:20,872 - INFO - 127.0.0.1 - - [01/Mar/2026 02:45:20] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:45:20,878 - INFO - 127.0.0.1 - - [01/Mar/2026 02:45:20] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:45:22,893 - INFO - 127.0.0.1 - - [01/Mar/2026 02:45:22] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:45:22,898 - INFO - 127.0.0.1 - - [01/Mar/2026 02:45:22] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:45:26,042 - INFO - 127.0.0.1 - - [01/Mar/2026 02:45:26] "POST /reset HTTP/1.1" 200 -
+2026-03-01 02:47:39,090 - INFO -  * Detected change in 'E:\\4th_sem\\DAA\\hasini\\Hasini_final (2)\\Hasini_final\\Hasini_final\\backend\\backtracking_variants.py', reloading
+2026-03-01 02:47:39,125 - INFO -  * Restarting with stat
+2026-03-01 02:51:04,273 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-01 02:51:04,274 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-01 02:51:04,275 - INFO -  * Restarting with stat
+2026-03-01 02:51:04,560 - WARNING -  * Debugger is active!
+2026-03-01 02:51:04,565 - INFO -  * Debugger PIN: 110-149-824
+2026-03-01 02:51:06,615 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:06] "POST /reset HTTP/1.1" 200 -
+2026-03-01 02:51:06,644 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:06] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:51:06,650 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:06] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:51:07,097 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:07] "POST /reset HTTP/1.1" 200 -
+2026-03-01 02:51:07,110 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:07] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:51:07,115 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:07] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:51:07,300 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:07] "POST /reset HTTP/1.1" 200 -
+2026-03-01 02:51:07,309 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:07] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:51:07,315 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:07] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:51:07,480 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:07] "POST /reset HTTP/1.1" 200 -
+2026-03-01 02:51:07,515 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:07] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:51:07,518 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:07] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:51:12,259 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:12] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:12,264 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:12] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:13,447 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:13] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 02:51:13,452 - INFO - Received /move request. Data: {'move': 'g2g4'}
+2026-03-01 02:51:13,452 - INFO - User move processed. New FEN: rnbqkbnr/pppppppp/8/8/6P1/8/PPPPPP1P/RNBQKBNR b KQkq - 0 1
+2026-03-01 02:51:13,452 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 02:51:13,499 - INFO - CPU Move committed: d7d5. Time taken: 0.05s. New FEN: rnbqkbnr/ppp1pppp/8/3p4/6P1/8/PPPPPP1P/RNBQKBNR w KQkq - 0 2
+2026-03-01 02:51:13,501 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:13] "POST /move HTTP/1.1" 200 -
+2026-03-01 02:51:18,120 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:18] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:18,124 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:18] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:19,290 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:19] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 02:51:19,294 - INFO - Received /move request. Data: {'move': 'g1f3'}
+2026-03-01 02:51:19,295 - INFO - User move processed. New FEN: rnbqkbnr/ppp1pppp/8/3p4/6P1/5N2/PPPPPP1P/RNBQKB1R b KQkq - 1 2
+2026-03-01 02:51:19,296 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 02:51:19,322 - INFO - CPU Move committed: c8g4. Time taken: 0.03s. New FEN: rn1qkbnr/ppp1pppp/8/3p4/6b1/5N2/PPPPPP1P/RNBQKB1R w KQkq - 0 3
+2026-03-01 02:51:19,323 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:19] "POST /move HTTP/1.1" 200 -
+2026-03-01 02:51:21,224 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:21] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:21,231 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:21] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:22,272 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:22] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 02:51:22,275 - INFO - Received /move request. Data: {'move': 'h2h3'}
+2026-03-01 02:51:22,276 - INFO - User move processed. New FEN: rn1qkbnr/ppp1pppp/8/3p4/6b1/5N1P/PPPPPP2/RNBQKB1R b KQkq - 0 3
+2026-03-01 02:51:22,276 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 02:51:22,314 - INFO - CPU Move committed: g4f3. Time taken: 0.04s. New FEN: rn1qkbnr/ppp1pppp/8/3p4/8/5b1P/PPPPPP2/RNBQKB1R w KQkq - 0 4
+2026-03-01 02:51:22,315 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:22] "POST /move HTTP/1.1" 200 -
+2026-03-01 02:51:23,608 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:23] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:23,614 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:23] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:24,474 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:24] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 02:51:24,479 - INFO - Received /move request. Data: {'move': 'e2f3'}
+2026-03-01 02:51:24,479 - INFO - User move processed. New FEN: rn1qkbnr/ppp1pppp/8/3p4/8/5P1P/PPPP1P2/RNBQKB1R b KQkq - 0 4
+2026-03-01 02:51:24,480 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 02:51:24,542 - INFO - CPU Move committed: e7e5. Time taken: 0.06s. New FEN: rn1qkbnr/ppp2ppp/8/3pp3/8/5P1P/PPPP1P2/RNBQKB1R w KQkq - 0 5
+2026-03-01 02:51:24,543 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:24] "POST /move HTTP/1.1" 200 -
+2026-03-01 02:51:32,197 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:32] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:32,204 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:32] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:35,056 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:35] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 02:51:35,059 - INFO - Received /move request. Data: {'move': 'f1c4'}
+2026-03-01 02:51:35,059 - INFO - User move processed. New FEN: rn1qkbnr/ppp2ppp/8/3pp3/2B5/5P1P/PPPP1P2/RNBQK2R b KQkq - 1 5
+2026-03-01 02:51:35,061 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 02:51:35,112 - INFO - CPU Move committed: d5c4. Time taken: 0.05s. New FEN: rn1qkbnr/ppp2ppp/8/4p3/2p5/5P1P/PPPP1P2/RNBQK2R w KQkq - 0 6
+2026-03-01 02:51:35,113 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:35] "POST /move HTTP/1.1" 200 -
+2026-03-01 02:51:36,586 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:36] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:36,592 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:36] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:37,407 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:37] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 02:51:37,412 - INFO - Received /move request. Data: {'move': 'd2d3'}
+2026-03-01 02:51:37,413 - INFO - User move processed. New FEN: rn1qkbnr/ppp2ppp/8/4p3/2p5/3P1P1P/PPP2P2/RNBQK2R b KQkq - 0 6
+2026-03-01 02:51:37,414 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 02:51:37,469 - INFO - CPU Move committed: c4d3. Time taken: 0.06s. New FEN: rn1qkbnr/ppp2ppp/8/4p3/8/3p1P1P/PPP2P2/RNBQK2R w KQkq - 0 7
+2026-03-01 02:51:37,469 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:37] "POST /move HTTP/1.1" 200 -
+2026-03-01 02:51:38,511 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:38] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:38,517 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:38] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:39,369 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:39] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 02:51:39,374 - INFO - Received /move request. Data: {'move': 'c2d3'}
+2026-03-01 02:51:39,375 - INFO - User move processed. New FEN: rn1qkbnr/ppp2ppp/8/4p3/8/3P1P1P/PP3P2/RNBQK2R b KQkq - 0 7
+2026-03-01 02:51:39,375 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 02:51:39,436 - INFO - CPU Move committed: d8d3. Time taken: 0.06s. New FEN: rn2kbnr/ppp2ppp/8/4p3/8/3q1P1P/PP3P2/RNBQK2R w KQkq - 0 8
+2026-03-01 02:51:39,436 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:39] "POST /move HTTP/1.1" 200 -
+2026-03-01 02:51:41,517 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:41] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:41,523 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:41] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:42,375 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:42] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 02:51:42,381 - INFO - Received /move request. Data: {'move': 'c1d2'}
+2026-03-01 02:51:42,381 - INFO - User move processed. New FEN: rn2kbnr/ppp2ppp/8/4p3/8/3q1P1P/PP1B1P2/RN1QK2R b KQkq - 1 8
+2026-03-01 02:51:42,382 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 02:51:42,506 - INFO - CPU Move committed: d3d2. Time taken: 0.13s. New FEN: rn2kbnr/ppp2ppp/8/4p3/8/5P1P/PP1q1P2/RN1QK2R w KQkq - 0 9
+2026-03-01 02:51:42,507 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:42] "POST /move HTTP/1.1" 200 -
+2026-03-01 02:51:43,383 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:43] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:43,390 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:43] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:44,248 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:44] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 02:51:44,250 - INFO - Received /move request. Data: {'move': 'd1d2'}
+2026-03-01 02:51:44,252 - INFO - User move processed. New FEN: rn2kbnr/ppp2ppp/8/4p3/8/5P1P/PP1Q1P2/RN2K2R b KQkq - 0 9
+2026-03-01 02:51:44,253 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 02:51:44,298 - INFO - CPU Move committed: g8f6. Time taken: 0.05s. New FEN: rn2kb1r/ppp2ppp/5n2/4p3/8/5P1P/PP1Q1P2/RN2K2R w KQkq - 1 10
+2026-03-01 02:51:44,299 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:44] "POST /move HTTP/1.1" 200 -
+2026-03-01 02:51:45,786 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:45] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:45,792 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:45] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:46,675 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:46] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 02:51:46,679 - INFO - Received /move request. Data: {'move': 'f3f4'}
+2026-03-01 02:51:46,680 - INFO - User move processed. New FEN: rn2kb1r/ppp2ppp/5n2/4p3/5P2/7P/PP1Q1P2/RN2K2R b KQkq - 0 10
+2026-03-01 02:51:46,681 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 02:51:46,688 - INFO - CPU Move committed: e5f4. Time taken: 0.01s. New FEN: rn2kb1r/ppp2ppp/5n2/8/5p2/7P/PP1Q1P2/RN2K2R w KQkq - 0 11
+2026-03-01 02:51:46,688 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:46] "POST /move HTTP/1.1" 200 -
+2026-03-01 02:51:48,132 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:48] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:48,140 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:48] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:49,173 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:49] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:49,178 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:49] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:50,532 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:50] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:50,539 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:50] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:51,340 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:51] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:51,346 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:51] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:52,573 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:52] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 02:51:52,577 - INFO - Received /move request. Data: {'move': 'b1c3'}
+2026-03-01 02:51:52,578 - INFO - User move processed. New FEN: rn2kb1r/ppp2ppp/5n2/8/5p2/2N4P/PP1Q1P2/R3K2R b KQkq - 1 11
+2026-03-01 02:51:52,578 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 02:51:52,645 - INFO - CPU Move committed: b8c6. Time taken: 0.07s. New FEN: r3kb1r/ppp2ppp/2n2n2/8/5p2/2N4P/PP1Q1P2/R3K2R w KQkq - 2 12
+2026-03-01 02:51:52,646 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:52] "POST /move HTTP/1.1" 200 -
+2026-03-01 02:51:53,522 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:53] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:53,528 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:53] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:55,308 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:55] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 02:51:55,313 - INFO - Received /move request. Data: {'move': 'c3e2'}
+2026-03-01 02:51:55,313 - INFO - User move processed. New FEN: r3kb1r/ppp2ppp/2n2n2/8/5p2/7P/PP1QNP2/R3K2R b KQkq - 3 12
+2026-03-01 02:51:55,314 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 02:51:55,350 - INFO - alphabeta_cpu_move called. FEN: r3kb1r/ppp2ppp/2n2n2/8/5p2/7P/PP1QNP2/R3K2R b KQkq - 3 12
+2026-03-01 02:51:55,351 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 02:51:55,351 - DEBUG - maximizing_player = True
+2026-03-01 02:51:55,352 - DEBUG - Moves to evaluate: 32
+2026-03-01 02:51:55,561 - INFO - Selected move: f8b4 with score 3.0
+2026-03-01 02:51:55,562 - INFO - CPU Move committed: f8b4. Time taken: 0.25s. New FEN: r3k2r/ppp2ppp/2n2n2/8/1b3p2/7P/PP1QNP2/R3K2R w KQkq - 4 13
+2026-03-01 02:51:55,563 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:55] "POST /move HTTP/1.1" 200 -
+2026-03-01 02:51:56,481 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:56] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:56,485 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:56] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:57,794 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:57] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 02:51:57,798 - INFO - Received /move request. Data: {'move': 'e2f4'}
+2026-03-01 02:51:57,799 - INFO - User move processed. New FEN: r3k2r/ppp2ppp/2n2n2/8/1b3N2/7P/PP1Q1P2/R3K2R b KQkq - 0 13
+2026-03-01 02:51:57,799 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 02:51:57,836 - INFO - CPU Move committed: b4d2. Time taken: 0.04s. New FEN: r3k2r/ppp2ppp/2n2n2/8/5N2/7P/PP1b1P2/R3K2R w KQkq - 0 14
+2026-03-01 02:51:57,837 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:57] "POST /move HTTP/1.1" 200 -
+2026-03-01 02:51:59,499 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:59] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:51:59,505 - INFO - 127.0.0.1 - - [01/Mar/2026 02:51:59] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:52:00,598 - INFO - 127.0.0.1 - - [01/Mar/2026 02:52:00] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 02:52:00,602 - INFO - Received /move request. Data: {'move': 'e1d2'}
+2026-03-01 02:52:00,602 - INFO - User move processed. New FEN: r3k2r/ppp2ppp/2n2n2/8/5N2/7P/PP1K1P2/R6R b kq - 0 14
+2026-03-01 02:52:00,604 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 02:52:00,639 - INFO - alphabeta_cpu_move called. FEN: r3k2r/ppp2ppp/2n2n2/8/5N2/7P/PP1K1P2/R6R b kq - 0 14
+2026-03-01 02:52:00,640 - DEBUG - Turn: WHITE, depth: 3
+2026-03-01 02:52:00,640 - DEBUG - maximizing_player = True
+2026-03-01 02:52:00,640 - DEBUG - Moves to evaluate: 32
+2026-03-01 02:52:00,818 - INFO - Selected move: g7g5 with score 8.0
+2026-03-01 02:52:00,819 - INFO - CPU Move committed: g7g5. Time taken: 0.22s. New FEN: r3k2r/ppp2p1p/2n2n2/6p1/5N2/7P/PP1K1P2/R6R w kq - 0 15
+2026-03-01 02:52:00,820 - INFO - 127.0.0.1 - - [01/Mar/2026 02:52:00] "POST /move HTTP/1.1" 200 -
+2026-03-01 02:52:02,172 - INFO - 127.0.0.1 - - [01/Mar/2026 02:52:02] "OPTIONS /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:52:02,179 - INFO - 127.0.0.1 - - [01/Mar/2026 02:52:02] "POST /legal-moves HTTP/1.1" 200 -
+2026-03-01 02:52:04,815 - INFO - 127.0.0.1 - - [01/Mar/2026 02:52:04] "OPTIONS /move HTTP/1.1" 200 -
+2026-03-01 02:52:04,823 - INFO - Received /move request. Data: {'move': 'f4d5'}
+2026-03-01 02:52:04,823 - INFO - User move processed. New FEN: r3k2r/ppp2p1p/2n2n2/3N2p1/8/7P/PP1K1P2/R6R b kq - 1 15
+2026-03-01 02:52:04,823 - INFO - Starting CPU search. Strategy: alphabeta, Depth: 3
+2026-03-01 02:52:04,859 - INFO - CPU Move committed: f6d5. Time taken: 0.04s. New FEN: r3k2r/ppp2p1p/2n5/3n2p1/8/7P/PP1K1P2/R6R w kq - 0 16
+2026-03-01 02:52:04,860 - INFO - 127.0.0.1 - - [01/Mar/2026 02:52:04] "POST /move HTTP/1.1" 200 -
+2026-03-01 02:52:13,319 - INFO - 127.0.0.1 - - [01/Mar/2026 02:52:13] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:52:13,323 - INFO - 127.0.0.1 - - [01/Mar/2026 02:52:13] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:52:13,368 - INFO - 127.0.0.1 - - [01/Mar/2026 02:52:13] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:52:13,373 - INFO - 127.0.0.1 - - [01/Mar/2026 02:52:13] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:52:14,521 - INFO - 127.0.0.1 - - [01/Mar/2026 02:52:14] "POST /reset HTTP/1.1" 200 -
+2026-03-01 02:52:17,975 - INFO - 127.0.0.1 - - [01/Mar/2026 02:52:17] "POST /reset HTTP/1.1" 200 -
+2026-03-01 02:52:18,045 - INFO - 127.0.0.1 - - [01/Mar/2026 02:52:18] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:52:18,049 - INFO - 127.0.0.1 - - [01/Mar/2026 02:52:18] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:52:20,376 - INFO - 127.0.0.1 - - [01/Mar/2026 02:52:20] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:52:20,380 - INFO - 127.0.0.1 - - [01/Mar/2026 02:52:20] "POST /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:52:20,429 - INFO - 127.0.0.1 - - [01/Mar/2026 02:52:20] "OPTIONS /set-strategy HTTP/1.1" 200 -
+2026-03-01 02:52:20,433 - INFO - 127.0.0.1 - - [01/Mar/2026 02:52:20] "POST /set-strategy HTTP/1.1" 200 -
